@@ -1,0 +1,33 @@
+{
+  "ciphertext_sha256": "e642ed506630ae5b2733b76254448d3e60bb48b94ac5c93bf252651149983075",
+  "experiment": "permutation_profile_and_equivalence_reference",
+  "key": {
+    "K1": 65536,
+    "K2": 65535,
+    "K3": 65534,
+    "N0": 1000,
+    "key_x0": 0.3
+  },
+  "manual_pipeline_matches_encrypt_image": true,
+  "parameters": {
+    "ab": 33,
+    "ag": 214,
+    "ar": 149,
+    "bb": 31,
+    "bg": 212,
+    "br": 147
+  },
+  "permuted_channel_sha256": {
+    "B": "f539a92ab16c03e89ac9d530dde882979a4fdf3f001114717d127eff9a62ccf1",
+    "G": "a92f40cd175fae190210104a486c4fad0ff871a447582acc9731fae847ac4911",
+    "R": "f2fe6e84b595fb31acadf2cca75e3e0d1427fea10d11227b1dc8f64945187f8d"
+  },
+  "profile_scope": "permute_rgb_channels only; includes sequential swaps and map target calculation",
+  "shape_height_width_channels": [
+    512,
+    512,
+    3
+  ],
+  "source_image": "C:\\Users\\NIRANJAN\\OneDrive\\Desktop\\BTP\\results\\experiment_runs\\full_validation_20261028_run03\\image_preparation\\lena_512_center_crop_lanczos_approx.png",
+  "source_sha256": "cbed3ed499352e24e2a24355b3fecdbeed2ab7b7c2fb1ad9a3fc88a0b0c8f0b6"
+}

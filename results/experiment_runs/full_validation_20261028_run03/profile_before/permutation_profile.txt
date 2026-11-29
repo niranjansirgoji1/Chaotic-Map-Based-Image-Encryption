@@ -1,0 +1,21 @@
+         34603072 function calls in 22.395 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000   22.395   22.395 permutation.py:68(permute_rgb_channels)
+        3    1.616    0.539   22.395    7.465 permutation.py:32(permute_channel)
+   786432    1.189    0.000   20.778    0.000 permutation.py:10(cat_map_target_position)
+   786432    2.297    0.000   19.590    0.000 permutation.py:98(_validate_target_arguments)
+  4718598    3.087    0.000   17.293    0.000 permutation.py:118(_validate_integer)
+  9437203    4.283    0.000   14.206    0.000 {built-in method builtins.isinstance}
+  4718598    1.938    0.000    9.923    0.000 <frozen abc>:117(__instancecheck__)
+  4718598    3.300    0.000    7.985    0.000 {built-in method _abc._abc_instancecheck}
+  4718598    1.871    0.000    4.685    0.000 <frozen abc>:121(__subclasscheck__)
+  4718598    2.814    0.000    2.814    0.000 {built-in method _abc._abc_subclasscheck}
+        3    0.001    0.000    0.001    0.000 {method 'copy' of 'numpy.ndarray' objects}
+        6    0.000    0.000    0.000    0.000 permutation.py:124(_validate_channel)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 permutation.py:130(_validate_rgb_inputs)
+
+

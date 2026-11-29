@@ -1,0 +1,68 @@
+{
+  "experiment": "plaintext_sensitivity_original_2018_algorithm",
+  "source_image": "C:\\Users\\NIRANJAN\\OneDrive\\Desktop\\BTP\\results\\experiment_runs\\full_validation_20261028_run03\\image_preparation\\lena_512_center_crop_lanczos_approx.png",
+  "source_sha256": "cbed3ed499352e24e2a24355b3fecdbeed2ab7b7c2fb1ad9a3fc88a0b0c8f0b6",
+  "image_shape_height_width_channels": [
+    512,
+    512,
+    3
+  ],
+  "trials": 200,
+  "completed_trials": 17,
+  "status": "interrupted",
+  "seed": 20261028,
+  "selection": "one uniformly sampled row, column, and RGB channel per trial",
+  "change": "selected byte becomes (value + 1) mod 256",
+  "key": {
+    "key_x0": 0.3,
+    "K1": 65536,
+    "K2": 65535,
+    "K3": 65534,
+    "N0": 1000
+  },
+  "key_range_profile": "reproduction",
+  "metrics": "NPCR/UACI over all RGB bytes and separately per channel",
+  "runtime_environment": {
+    "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.2"
+  },
+  "summary": {
+    "npcr_all_channels_pct": {
+      "mean": 99.61387035893459,
+      "std_population": 0.0035024630980657226
+    },
+    "uaci_all_channels_pct": {
+      "mean": 33.48588432361878,
+      "std_population": 0.010333772015538955
+    },
+    "npcr_r_pct": {
+      "mean": 99.6085896211512,
+      "std_population": 0.004350350126200505
+    },
+    "uaci_r_pct": {
+      "mean": 33.47295952503244,
+      "std_population": 0.04783867926769249
+    },
+    "npcr_g_pct": {
+      "mean": 99.62140251608456,
+      "std_population": 0.006581440707447054
+    },
+    "uaci_g_pct": {
+      "mean": 33.48168985791409,
+      "std_population": 0.012248449366717476
+    },
+    "npcr_b_pct": {
+      "mean": 99.61161893956802,
+      "std_population": 0.006830059599022786
+    },
+    "uaci_b_pct": {
+      "mean": 33.50300358790977,
+      "std_population": 0.021645676858621562
+    }
+  },
+  "limitations": [
+    "This is a project experiment; compare to the paper only with matched images and settings.",
+    "NPCR/UACI are statistical measurements, not evidence of cryptographic security."
+  ]
+}

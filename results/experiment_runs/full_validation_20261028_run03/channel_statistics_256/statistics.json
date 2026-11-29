@@ -1,0 +1,92 @@
+{
+  "directions": [
+    "horizontal",
+    "vertical",
+    "diagonal",
+    "anti_diagonal"
+  ],
+  "encrypted": {
+    "B": {
+      "correlation": {
+        "anti_diagonal": -0.0016371560343711085,
+        "diagonal": 0.004188146446087473,
+        "horizontal": 0.0027925536589448892,
+        "vertical": 7.686594588153853e-05
+      },
+      "entropy_bits": 7.997767109413195,
+      "histogram_variance_population_256_bins": 203.8359375
+    },
+    "G": {
+      "correlation": {
+        "anti_diagonal": -0.0016434547783708247,
+        "diagonal": 0.005590711287785554,
+        "horizontal": -0.005747821517853379,
+        "vertical": -0.007826207348782342
+      },
+      "entropy_bits": 7.997370439914425,
+      "histogram_variance_population_256_bins": 238.171875
+    },
+    "R": {
+      "correlation": {
+        "anti_diagonal": -0.0024647967853725157,
+        "diagonal": 0.0032953487807540903,
+        "horizontal": 0.004858686949204626,
+        "vertical": 0.0025920877051974563
+      },
+      "entropy_bits": 7.996939267945768,
+      "histogram_variance_population_256_bins": 278.2109375
+    }
+  },
+  "experiment": "per_channel_image_statistics_original_2018_algorithm",
+  "image_shape_height_width_channels": [
+    256,
+    256,
+    3
+  ],
+  "key": {
+    "K1": 65536,
+    "K2": 65535,
+    "K3": 65534,
+    "N0": 1000,
+    "key_x0": 0.3
+  },
+  "key_range_profile": "reproduction",
+  "limitations": [
+    "Statistical measurements are not a cryptographic security evaluation.",
+    "Paper comparison requires matching image content, size, channel, and metric protocol."
+  ],
+  "original": {
+    "B": {
+      "correlation": {
+        "anti_diagonal": 0.8650712180909731,
+        "diagonal": 0.86657290773185,
+        "horizontal": 0.9318871291106039,
+        "vertical": 0.9230274581541064
+      },
+      "entropy_bits": 4.470997832229781,
+      "histogram_variance_population_256_bins": 3727138.234375
+    },
+    "G": {
+      "correlation": {
+        "anti_diagonal": 0.8621161187781036,
+        "diagonal": 0.863681543144152,
+        "horizontal": 0.9298083581345827,
+        "vertical": 0.9219947268921277
+      },
+      "entropy_bits": 4.432067467775143,
+      "histogram_variance_population_256_bins": 3737276.0234375
+    },
+    "R": {
+      "correlation": {
+        "anti_diagonal": 0.8580290388911981,
+        "diagonal": 0.859736913552736,
+        "horizontal": 0.9279656670352711,
+        "vertical": 0.9197476130737273
+      },
+      "entropy_bits": 4.443799463560383,
+      "histogram_variance_population_256_bins": 3757138.578125
+    }
+  },
+  "source_image": "C:\\Users\\NIRANJAN\\OneDrive\\Desktop\\BTP\\results\\experiment_runs\\full_validation_20261028_run03\\image_preparation_256\\lena_256_center_crop_lanczos_approx.png",
+  "source_sha256": "a6000a91a3a2ff57ff0a9b6e22ddd79ecee4dc89d272b504ed8e7b33f8b3dcf1"
+}

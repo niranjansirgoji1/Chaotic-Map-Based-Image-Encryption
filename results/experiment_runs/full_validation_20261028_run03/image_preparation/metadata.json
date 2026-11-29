@@ -1,0 +1,21 @@
+{
+  "artifact": "lena_512_center_crop_lanczos_approx.png",
+  "source": "C:\\Users\\NIRANJAN\\OneDrive\\Desktop\\BTP\\data\\input\\lena.png",
+  "source_size_width_height": [
+    968,
+    637
+  ],
+  "source_sha256": "b578a5c0be9e5cdc15cd2e85626f54fda9d1e2fb5618491d55e255a70ecb94e8",
+  "operation": "center crop to square, then resize using Pillow LANCZOS",
+  "crop_box": [
+    165,
+    0,
+    802,
+    637
+  ],
+  "output_size_width_height": [
+    512,
+    512
+  ],
+  "classification": "reproduction approximation; not a canonical paper Lena raster"
+}

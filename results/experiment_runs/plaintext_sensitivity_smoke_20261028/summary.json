@@ -1,0 +1,66 @@
+{
+  "experiment": "plaintext_sensitivity_original_2018_algorithm",
+  "source_image": "C:\\Users\\NIRANJAN\\AppData\\Local\\Temp\\btp_sensitivity_probe.png",
+  "source_sha256": "d23cf17048c3309ac88647bf523066b5be40e7f564d5891193c6b44078ad510d",
+  "image_shape_height_width_channels": [
+    8,
+    9,
+    3
+  ],
+  "trials": 2,
+  "seed": 41,
+  "selection": "one uniformly sampled row, column, and RGB channel per trial",
+  "change": "selected byte becomes (value + 1) mod 256",
+  "key": {
+    "key_x0": 0.3,
+    "K1": 65536,
+    "K2": 65535,
+    "K3": 65534,
+    "N0": 1000
+  },
+  "key_range_profile": "reproduction",
+  "metrics": "NPCR/UACI over all RGB bytes and separately per channel",
+  "runtime_environment": {
+    "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.2"
+  },
+  "summary": {
+    "npcr_all_channels_pct": {
+      "mean": 100.0,
+      "std_population": 0.0
+    },
+    "uaci_all_channels_pct": {
+      "mean": 33.191721132897605,
+      "std_population": 1.8028322440087141
+    },
+    "npcr_r_pct": {
+      "mean": 100.0,
+      "std_population": 0.0
+    },
+    "uaci_r_pct": {
+      "mean": 28.055555555555557,
+      "std_population": 0.6699346405228734
+    },
+    "npcr_g_pct": {
+      "mean": 100.0,
+      "std_population": 0.0
+    },
+    "uaci_g_pct": {
+      "mean": 35.22331154684096,
+      "std_population": 2.1132897603485823
+    },
+    "npcr_b_pct": {
+      "mean": 100.0,
+      "std_population": 0.0
+    },
+    "uaci_b_pct": {
+      "mean": 36.2962962962963,
+      "std_population": 2.625272331154683
+    }
+  },
+  "limitations": [
+    "This is a project experiment; compare to the paper only with matched images and settings.",
+    "NPCR/UACI are statistical measurements, not evidence of cryptographic security."
+  ]
+}

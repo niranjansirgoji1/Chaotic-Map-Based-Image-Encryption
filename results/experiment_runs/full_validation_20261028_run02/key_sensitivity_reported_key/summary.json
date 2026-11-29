@@ -1,0 +1,30 @@
+{
+  "experiment": "key_sensitivity_original_2018_algorithm",
+  "source_image": "C:\\Users\\NIRANJAN\\OneDrive\\Desktop\\BTP\\data\\input\\lena.png",
+  "source_sha256": "b578a5c0be9e5cdc15cd2e85626f54fda9d1e2fb5618491d55e255a70ecb94e8",
+  "image_shape_height_width_channels": [
+    637,
+    968,
+    3
+  ],
+  "baseline_key": {
+    "key_x0": 0.3,
+    "K1": 65536,
+    "K2": 65535,
+    "K3": 65534,
+    "N0": 1000
+  },
+  "key_range_profile": "reproduction",
+  "perturbations": "key_x0 + 1e-16; K1, K2, K3, and N0 each +1 independently",
+  "actual_key_x0_delta": "1.1102230246251565e-16",
+  "runtime_environment": {
+    "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.2"
+  },
+  "results_csv": "results.csv",
+  "limitations": [
+    "This is one image and one baseline key; it is not a security proof.",
+    "The paper's reported example K values are below its separately stated 10^5 lower bound."
+  ]
+}
