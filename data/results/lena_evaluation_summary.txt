@@ -1,0 +1,42 @@
+# Summary of experimental results
+
+Image filename: lena.png
+Image dimensions: 512 x 512
+
+## Entropy summary
+Image            R entropy       G entropy       B entropy
+Original         7.2531023574  7.5940379163  6.9684269460
+Encrypted        7.9993902141  7.9993909979  7.9993016131
+
+## Histogram variance summary (population variance over 256 bins)
+Image            R variance      G variance      B variance
+Original         1017334.6953125000  455718.8046875000  1377355.8671875000
+Encrypted        885.2734375000  887.3984375000  1014.4609375000
+
+## Adjacent pixel correlation summary
+Channel  Direction   Original correlation  Encrypted correlation
+R            horizontal             0.9797735021           0.0038811805
+R            vertical               0.9893156870          -0.0000561675
+R            diagonal               0.9696937597          -0.0012363865
+R            anti_diagonal          0.9777249410          -0.0011450846
+G            horizontal             0.9690672254          -0.0022794173
+G            vertical               0.9824934762          -0.0023997447
+G            diagonal               0.9555464554           0.0000817148
+G            anti_diagonal          0.9654137284           0.0000375668
+B            horizontal             0.9327423026          -0.0088835708
+B            vertical               0.9576047504          -0.0013178383
+B            diagonal               0.9182861663           0.0012939523
+B            anti_diagonal          0.9254469685           0.0006762114
+
+## Differential sensitivity summary
+Experiment                         NPCR (%)        UACI (%)
+One-byte plaintext modification    99.6144612630  33.4592352973
+K1 + 1 encryption key modification 99.6121724447  33.4449428982
+
+## Decryption summary
+Experiment          Different bytes    Different pixels    MSE            PSNR
+Correct key                       3                   3  0.0833307902  58.9227486073
+Wrong key                    781606              262144  5350.6939163208  10.8467025277
+
+## Recovery observation
+The faithful implementation recovers all image values except one unrecoverable value per RGB channel under the original paper's first diffusion formulation. In this experiment, this produced exactly 3 differing byte values at 3 pixel positions.
